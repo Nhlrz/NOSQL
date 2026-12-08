@@ -1,6 +1,5 @@
 #!/usr/bin/env bash
 # Affiche toutes les 5 s la répartition des données et l'état du balancer.
-# À lancer dans un terminal pendant l'insertion : bash monitor.sh
 
 while true; do
   clear
